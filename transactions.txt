@@ -1,0 +1,8 @@
+
+  ------MPESA STATEMENTS------
+[SYSTEM RESET] Type: Reset | Amount(Ksh): 0 | New Balance(Ksh): 1000
+[Mon Feb 23 10:41:07 2026] Type: Deposit | Amount(Ksh): 8,000.00 | New Balance(Ksh): 9,000.00
+[Mon Feb 23 10:43:10 2026] Type: Withdrawal | Amount(Ksh): 1,000.00 | New Balance(Ksh): 8,000.00
+[Wed Feb 25 11:53:16 2026] Type: Withdrawal | Amount(Ksh): 600.00 | New Balance(Ksh): 7,400.00
+[Thu Feb 26 19:15:28 2026] Type: Withdrawal | Amount(Ksh): 6,200.00 | New Balance(Ksh): 1,200.00
+[Wed Mar 11 09:40:10 2026] Type: Deposit | Amount(Ksh): 7,000.00 | New Balance(Ksh): 8,200.00
